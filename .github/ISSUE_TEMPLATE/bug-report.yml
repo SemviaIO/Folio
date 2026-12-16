@@ -1,5 +1,5 @@
-name: Bug Report
-description: Report a bug or unexpected behavior in Folio
+name: Bug Report (desktop app)
+description: Report a bug in the Folio desktop app on macOS, Windows or Linux
 title: "[Bug]: "
 labels: ["bug"]
 body:
@@ -34,10 +34,20 @@ body:
       description: Help → About, or the version shown on the updater prompt
     validations:
       required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Operating system
+      options:
+        - macOS
+        - Windows
+        - Linux
+    validations:
+      required: true
   - type: input
     id: os
     attributes:
-      label: macOS version
-      placeholder: "e.g. macOS 15.3 (Apple Silicon)"
+      label: OS version
+      placeholder: "e.g. macOS 15.3 (Apple Silicon), Windows 11 23H2, Ubuntu 24.04"
     validations:
       required: true
