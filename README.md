@@ -31,8 +31,8 @@ the licenses that expire by March 2027._
 ## Get started
 
 1. **[Download Folio](https://semvia.io/download)** for macOS (Apple Silicon),
-   Windows 10 or later (x64) or Linux (x86_64 AppImage). It keeps itself up to
-   date.
+   Windows 10 or later (x64) or Linux (x86_64 `.deb` or `.rpm`). It keeps
+   itself up to date.
 2. Open any folder as a workspace.
 3. **[Connect your agent](https://semvia.io/docs/quickstart/connect-your-agent)**
    and ask it to model one process you know well.
